@@ -1,6 +1,7 @@
 package com.pluralsight;
 
 import com.pluralsight.finance.BankAccount;
+import com.pluralsight.finance.Portfolio;
 
 public class FinancialApplication {
     public static void main(String[] args) {
@@ -10,6 +11,7 @@ public class FinancialApplication {
         account1.deposit(100);
         account2.deposit(100);
         account1.withdraw(50);
-        ;
     }
+
+
 }
